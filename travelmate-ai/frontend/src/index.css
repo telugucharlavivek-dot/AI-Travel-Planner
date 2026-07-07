@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: "Public Sans", sans-serif;
+}
+
+/* dashed "flight path" divider used in the sidebar */
+.flight-divider {
+  border-top: 1px dashed #DCD3BC;
+}
+
+.dark .flight-divider {
+  border-top: 1px dashed #28433D;
+}
